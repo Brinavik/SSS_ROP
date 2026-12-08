@@ -1,0 +1,20 @@
+# 课程资料：实验讲解、课件等 PDF 不进仓库
+*.pdf
+
+# Python 缓存与虚拟环境
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# 编译、调试产生的中间文件
+*.o
+*.obj
+*.out
+core
+core.*
+*.core
+
+# 提交包与临时压缩文件
+*.zip
+*.tar.gz
