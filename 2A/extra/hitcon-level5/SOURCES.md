@@ -76,4 +76,4 @@ GNU C Library (Ubuntu GLIBC 2.23-0ubuntu9)
 
 ## 状态
 
-只下载和校验，尚未开始分析/利用。之后做这题时再单独提交 exp 和 writeup。
+已完成 ret2csu 利用，exp 见 `2A/exploits/level5.py`，报告见 `2A/report/REPORT.md` 第 5 章。本机使用系统 64 位 libc（glibc 2.35）计算偏移；题目自带 `libc.so` 是 2.23，只有配对的 64 位 loader 才使用它的偏移。
