@@ -18,3 +18,31 @@ core.*
 # 提交包与临时压缩文件
 *.zip
 *.tar.gz
+
+# IDA / Hex-Rays 本地安装与许可证（体积大，且含个人授权信息，一律不进仓库）
+/ida/
+/ida-install/
+*.hexlic
+ida.key
+*.run
+/.home/
+/.idausr/
+.idapro/
+
+# IDA 数据库与分析产物（打开二进制时会在同目录生成）
+*.id0
+*.id1
+*.id2
+*.idb
+*.i64
+*.nam
+*.til
+
+# 报告、截图与 IDA 工作目录（不提交到 GitHub）
+report/
+2A/report/
+screenshots/
+2A/screenshots/
+/.shots/
+/IDA/
+*.xwd
